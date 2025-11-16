@@ -1,0 +1,47 @@
+Modern Admin Dashboard
+Version 1.0.0
+Release Date: 16 November 2025
+
+License: MIT License + Standard License
+Developer: Mohammed Alathamna / Software Engineer
+Email: eng.mhmdathamna@gmail.com
+
+---------------------------------------------------------
+[1.0.0] – Initial Release
+---------------------------------------------------------
+- Full Admin Dashboard template built with:
+    • React 18
+    • TypeScript
+    • TailwindCSS
+    • Vite
+- Dark Elegant theme (default)
+- Responsive design for mobile, tablet, and desktop
+- Layout includes:
+    • Sidebar navigation
+    • Topbar with Dark/Light mode toggle
+    • Main content area
+- Pages included:
+    • Dashboard
+    • Users
+    • Products
+    • Analytics
+    • Settings
+    • Auth (Login & Register)
+- Components included:
+    • Card, Table, Button, Input
+    • Theme Toggle for Dark/Light mode
+    • Responsive Layout
+- Documentation included:
+    • Installation instructions
+    • Customization guide
+    • Folder structure explanation
+- Live Demo ready (deployable to Vercel or Netlify)
+
+---------------------------------------------------------
+Planned updates for next version (1.1.0):
+---------------------------------------------------------
+- Add more UI components (Charts Widgets, Analytics Cards)
+- Add more Auth pages (Forgot Password, Reset Password)
+- Enhanced forms validation
+- Improved accessibility and performance
+- Additional dashboard widgets

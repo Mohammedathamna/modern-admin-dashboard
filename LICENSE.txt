@@ -1,0 +1,102 @@
+﻿Modern Admin Dashboard
+
+Copyright (c) 2025 Mohammed Alathamna / Software Engineer
+
+========================================================
+DUAL LICENSE: MIT License + Standard License
+========================================================
+
+SECTION 1: MIT LICENSE
+========================================================
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+2. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+SECTION 2: STANDARD LICENSE
+========================================================
+
+1. GRANT OF LICENSE
+   This Software is licensed, not sold. Subject to the terms and conditions of
+   this license, Mohammed Alathamna grants you a limited, non-exclusive,
+   non-transferable license to use this Software.
+
+2. PERMITTED USE
+   You may:
+   - Use the Software for personal, educational, or commercial purposes
+   - Modify the Software for your own use
+   - Integrate the Software into your projects
+   - Use as a template or boilerplate for new projects
+
+3. RESTRICTIONS
+   You may NOT:
+   - Remove or alter any copyright, trademark, or proprietary notices
+   - Redistribute the original Software without proper attribution
+   - Claim ownership of the original Software or its source code
+   - Use the Software for malicious or illegal purposes
+
+4. ATTRIBUTION REQUIREMENT
+   All copies, modifications, and distributions must include:
+   - Original copyright notice
+   - Link to the original repository (if applicable)
+   - Attribution to Mohammed Alathamna
+
+5. DERIVATIVE WORKS
+   Works derived from this Software must:
+   - Retain the original copyright notice
+   - Include a notice of modifications made
+   - Be distributed under compatible terms
+   - Include proper attribution to the original author
+
+6. COMMERCIAL USE
+   Commercial use is permitted with proper attribution. If used in a commercial
+   product, you must provide clear attribution to Mohammed Alathamna.
+
+7. DISCLAIMER OF WARRANTIES
+   The Software is provided on an "AS-IS" basis. The author makes no warranties,
+   express or implied, including but not limited to warranties of merchantability,
+   fitness for a particular purpose, or non-infringement.
+
+8. LIMITATION OF LIABILITY
+   In no event shall the authors or copyright holders be liable for any claim,
+   damages, or other liability arising from or in connection with the Software.
+
+9. TERMINATION
+   This license is effective until terminated. Your rights under this license
+   will terminate automatically if you breach any of its terms and conditions.
+
+
+
+SECTION 3: THIRD-PARTY DEPENDENCIES
+========================================================
+This project uses the following open-source libraries, each with their own licenses:
+- React 18 (MIT License)
+- React Router DOM (MIT License)
+- TypeScript (Apache License 2.0)
+- Vite (MIT License)
+- TailwindCSS (MIT License)
+- Recharts (MIT License)
+- Lucide React (ISC License)
+
+All third-party libraries comply with their respective open-source licenses.
+
+SECTION 4: CONTACT & SUPPORT
+========================================================
+For questions or inquiries regarding this license, contact:
+Email: eng.mhmdathamna@gmail.com
+
+Last Updated: November 16, 2025
